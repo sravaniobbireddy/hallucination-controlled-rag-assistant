@@ -4,3 +4,4 @@ __pycache__/
 faiss_index/
 docs/
 .DS_Store
+.streamlit/secrets.toml
